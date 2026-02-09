@@ -465,7 +465,7 @@ def generate_charts(
 
     # Primary teal for your model, chart_2 (blue-teal) for baseline
     bars1 = ax.bar(x - width/2, your_rates, width,
-                   label=f'Sonnet 4.5 (Your Run)', color=colors["primary"], edgecolor=colors["chart_2"], linewidth=1.5)
+                   label='Claude Sonnet 4.5', color=colors["primary"], edgecolor=colors["chart_2"], linewidth=1.5)
     bars2 = ax.bar(x + width/2, baselines, width,
                    label='Claude 3.5 Sonnet (Official Baseline)', color=colors["chart_2"], edgecolor=colors["chart_1"], linewidth=1.5)
 

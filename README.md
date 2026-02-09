@@ -16,18 +16,35 @@ cd tau2-telemetry
 cp /path/to/your/tau2-bench/results/*.json data/simulations/
 ```
 
-## Quick Start with UV
+## Setup
 
-Once you have simulation data in `data/simulations/`, running the analysis is simple with [UV](https://github.com/astral-sh/uv). No manual environment setup required!
+### Install UV
+
+If you don't have [UV](https://github.com/astral-sh/uv) installed yet:
 
 ```bash
-# Run any analysis script - UV handles dependencies automatically
+curl -LsSf https://astral.sh/uv/install.sh | sh
+```
+
+### Initialize the project
+
+From the repo root, create the virtual environment and install all dependencies:
+
+```bash
+uv sync
+```
+
+This reads `pyproject.toml`, creates a `.venv`, and installs `matplotlib`, `numpy`, and `tabulate`.
+
+### Running the scripts
+
+Once synced, use `uv run` to execute any script — it automatically uses the project environment:
+
+```bash
 uv run python scripts/analyze_simulations.py data/simulations/ -o reports/
 uv run python scripts/analyze_trials.py data/simulations/ -o reports/
 uv run python scripts/analyze_trials_tools.py data/simulations/ -o reports/
 ```
-
-That's it! UV automatically reads the `pyproject.toml`, installs dependencies, and runs your script.
 
 ---
 
