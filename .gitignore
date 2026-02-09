@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Virtual environment
+.venv/
+
+# macOS
+.DS_Store
+
+# Figure backups (originals kept in figures/)
+figures/backup/
+
+# uv lock (regenerated from pyproject.toml)
+uv.lock
+
+# Personal stuff
+.env
+.claude/
+playground/
